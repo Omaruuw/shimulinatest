@@ -738,3 +738,29 @@ header {
 :target {
     scroll-margin-top: 120px;
 }
+
+/* إظهار زر الطلب وضبط صف الهيدر على الموبايل */
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding: 12px 0;
+    }
+
+    .logo-img {
+        height: 54px;
+    }
+
+    .nav-btn,
+    #openOrderBtn,
+    .order-btn,
+    .menu-toggle,
+    .hamburger {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        visibility: visible;
+        opacity: 1;
+        flex-shrink: 0;
+    }
+}
