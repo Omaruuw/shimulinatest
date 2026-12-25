@@ -730,3 +730,11 @@ header {
         width: 100%;
     }
 }
+
+[id] {
+    scroll-margin-top: 120px;
+}
+
+:target {
+    scroll-margin-top: 120px;
+}
